@@ -10,27 +10,7 @@ The project includes several regression algorithms to compare performance and de
 ---
 
 ## 🧩 Project Structure
-📁 AQI-Predictor/
-│
-├── Data/
-│ ├── Html_Data/
-│ ├── Real-Data/
-│ └── AQI/
-│
-├── AQI_Plot.py
-├── Extract_combine.py
-├── LinearRegression.ipynb
-├── DecisionTree.ipynb
-├── RandomForestRegressor.ipynb
-├── RidgeLasso.ipynb
-├── XgboostRegressor.ipynb
-│
-├── regression_model.pkl
-├── random_forest_regression_model.pkl
-├── lasso_regression_model.pkl
-├── decision_regression_model.pkl
-│
-└── README.md
+<img width="386" height="480" alt="image" src="https://github.com/user-attachments/assets/2bdf6dfb-818b-447a-a578-7cfad65dc815" />
 
 ## ⚙️ Workflow / Lifecycle of the Project
 
@@ -71,6 +51,8 @@ The project includes several regression algorithms to compare performance and de
 | **XGBoost Regressor**   | **19.81**  | **1433.65**  | **37.86**    |
 
 ✅ **Best Model:** XGBoost Regressor (lowest error values)
+
+<img width="614" height="424" alt="image" src="https://github.com/user-attachments/assets/1fca7e0a-7fd0-4c12-9b1d-fd0d5a2b010a" />
 
 ## 🧠 Key Learnings
 - Importance of feature cleaning and consistent daily aggregation.
